@@ -14,13 +14,11 @@ I am currently open to remote, part-time freelance projects focusing on:
 
 * **Data Curation & Standardization:** Cleaning SMILES strings, handling tautomers, removing salts, and filtering large datasets using RDKit and Python.
 * **Pipeline Automation:** Developing automated workflows for molecular descriptor generation (e.g., LogP, Morgan fingerprints) and preparing inputs for ML models.
-* **Model Evaluation:** Implementing external validation techniques to robustly assess the performance of predictive models (e.g., SVR).
 
 ## 💻 Tech Stack
 * **Languages:** Python
 * **Chemoinformatics:** RDKit
 * **Data Science & ML:** Pandas, Scikit-learn, Numpy
-* **Visualization:** Matplotlib, Seaborn
 * **Other Tools:** Jupyter Notebooks, Git
 
 ## 📂 Featured Projects
